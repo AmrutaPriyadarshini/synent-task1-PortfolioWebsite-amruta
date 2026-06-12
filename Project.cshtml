@@ -1,0 +1,321 @@
+﻿@page
+@model Portfolio1.Pages.ProjectModel
+@{
+    ViewData["Title"] = "Project page";
+}
+<!-- Projects Section -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h1 style="color:#7C3AED;">My Projects</h1>
+            <p>Some of the projects I have built using modern technologies.</p>
+        </div>
+
+        <!-- Project Card -->
+        <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+
+            <!-- Top Images -->
+            <div class="p-4 pb-0">
+                <div class="row g-2">
+
+                    <div class="col-md-12 col-12">
+                        <div class="img-box">
+                            <img src="img/Project (16).png" class="gallery-img"
+                                 data-bs-toggle="modal"
+                                 data-bs-target="#imgModal"
+                                 onclick="showImg(this.src)">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-6">
+                        <div class="img-box">
+                            <img src="img/Project (15).png" class="gallery-img"
+                                 data-bs-toggle="modal"
+                                 data-bs-target="#imgModal"
+                                 onclick="showImg(this.src)">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-6">
+                        <div class="img-box">
+                            <img src="img/Project (14).png" class="gallery-img"
+                                 data-bs-toggle="modal"
+                                 data-bs-target="#imgModal"
+                                 onclick="showImg(this.src)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Content -->
+            <div class="card-body p-4">
+
+                <h2 class="fw-bold mb-3" style="color:orchid;">Skin Care</h2>
+
+                <p class="mb-3 text-muted">
+                    A smart and user-friendly web application designed to help middle-class women solve common skin problems
+                    by discovering affordable skincare products and effective home remedies. 
+                    It provides budget-friendly solutions, personalized suggestions, and simple skincare
+                    guidance for healthier skin without expensive treatments.
+                </p>
+
+                <p class="mb-3">
+                    <strong style="color:orchid;">Technologies Used:</strong>
+                    HTML, CSS, Bootstrap, JavaScript, ASP.NET Core, SQL Server
+                </p>
+
+                <h5 class="mb-2" style="color:orchid;">Features</h5>
+
+                <ul class="mb-4">
+                    <li>Solve Real World Problems</li>
+                    <li>Responsive Design</li>
+                    <li>User Authentication</li>
+                    <li>CRUD Operations</li>
+                    <li>Database Integration</li>
+                    <li>Modern UI Interface</li>
+                </ul>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="https://github.com/AmrutaPriyadarshini/SkinCare" class="btn btn-dark px-4" target="_blank"
+                    style="background:#7C3AED; color:white; border-radius:10px; font-weight:600;">GitHub</a>
+                    <a href="https://amruta.runasp.net/cs/" class="btn btn-outline-light px-4" target="_blank"
+                    style="border:2px solid #7C3AED; color:#7C3AED; border-radius:10px; font-weight:600;">Live Demo</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Project 2 -->
+        <!-- Project Card -->
+        <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+
+            <!-- Top Images -->
+            <div class="p-4 pb-0">
+                <div class="row g-2">
+
+                    <div class="col-md-12 col-12">
+                        <div class="img-box">
+                            <img src="img/Project (8).png" class="gallery-img"
+                                 data-bs-toggle="modal"
+                                 data-bs-target="#imgModal"
+                                 onclick="showImg(this.src)">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-6">
+                        <div class="img-box">
+                            <img src="img/Project (7).png" class="gallery-img"
+                                 data-bs-toggle="modal"
+                                 data-bs-target="#imgModal"
+                                 onclick="showImg(this.src)">
+                        </div>
+                    </div>
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (2).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+
+                    <div class="col-md-6 col-6">
+                        <div class="img-box">
+                            <img src="img/Project (5).png" class="gallery-img"
+                                 data-bs-toggle="modal"
+                                 data-bs-target="#imgModal"
+                                 onclick="showImg(this.src)">
+                        </div>
+                    </div>
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (4).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (3).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (1).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+                </div>
+            </div>
+
+            <!-- Bottom Content -->
+            <div class="card-body p-4">
+
+                <h2 class="fw-bold mb-3" style="color:green;">Library Management System</h2>
+
+                <p class="mb-3 text-muted">
+            A modern and efficient Library Management System designed to simplify book management, student records, 
+            and borrowing processes. It helps libraries organize books, track issued and returned books, manage users,
+            and improve daily operations through a clean and user-friendly interface.
+        </p>
+
+                <p class="mb-3">
+            <strong style="color:green;">Technologies Used:</strong>
+                    HTML, CSS, Bootstrap, JavaScript, ASP.NET Core, SQL Server
+                </p>
+
+        <h5 class="mb-2" style="color:green;">Features</h5>
+
+                <ul class="mb-4">
+            <li>Book Issue & Return Management</li>
+            <li>Responsive Design</li>
+            <li>User Authentication</li>
+            <li>Add, Update & Delete Books</li>
+            <li>Search Books Instantly</li>
+            <li>Database Integration</li>
+            <li>Fine Calculation System</li>
+            <li>Modern User Interface</li>
+        </ul>
+
+                <div class="d-flex flex-wrap gap-3">
+            <a href="https://github.com/AmrutaPriyadarshini/Library-Management-System" class="btn btn-dark px-4" target="_blank"
+                       style="background:#7C3AED; color:white; border-radius:10px; font-weight:600;">GitHub</a>
+                </div>
+            </div>
+        </div>
+<!-- Project 3 -->
+<!-- Project Card -->
+<div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+
+    <!-- Top Images -->
+    <div class="p-4 pb-0">
+        <div class="row g-2">
+
+            <div class="col-md-12 col-12">
+                <div class="img-box">
+                    <img src="img/Project (13).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (12).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (11).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (10).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+            <div class="col-md-6 col-6">
+                <div class="img-box">
+                    <img src="img/Project (9).png" class="gallery-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#imgModal"
+                         onclick="showImg(this.src)">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Content -->
+    <div class="card-body p-4">
+
+        <h2 class="fw-bold mb-3" style="color:purple;">Career Guidance Website</h2>
+
+        <p class="mb-3 text-muted">
+            A modern Career Guidance Website that helps students choose the right career based on 
+            their interests and skills, not just marks. It provides career suggestions, skill tests, 
+            and learning paths in a simple and user-friendly way.
+            <br/>
+            <strong style="color:purple;">Notice: </strong><strong>This is only a project idea and not professional career counseling.</strong>
+        </p>
+
+        <p class="mb-3">
+            <strong style="color:purple;">Technologies Used:</strong>
+            HTML, CSS, Bootstrap, JavaScript, ASP.NET Core, SQL Server
+        </p>
+
+        <h5 class="mb-2" style="color:purple;">Features</h5>
+
+        <ul class="mb-4">
+            <li>Career Suggestions Based on Skills</li>
+            <li>Responsive Design</li>
+            <li>User Authentication</li>
+            <li>Career Path Guidance</li>
+            <li>Database Integration</li>
+            <li>Modern User Interface</li>
+        </ul>
+
+        <div class="d-flex flex-wrap gap-3">
+            <a href="https://github.com/AmrutaPriyadarshini/CareerGuidance" class="btn btn-dark px-4" target="_blank"
+               style="background:#7C3AED; color:white; border-radius:10px; font-weight:600;">GitHub</a>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="imgModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-transparent border-0">
+            <img id="modalImg" class="img-fluid rounded-4">
+        </div>
+    </div>
+</div>
+
+
+<style>
+    .img-box {
+        overflow: hidden;
+        border-radius: 14px;
+    }
+
+    .gallery-img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        background: white;
+        cursor: pointer;
+        transition: 0.4s ease;
+    }
+
+        .gallery-img:hover {
+            transform: scale(1.07);
+        }
+</style>
+
+
+<script>
+    function showImg(src){
+        document.getElementById("modalImg").src = src;
+    }
+</script>
